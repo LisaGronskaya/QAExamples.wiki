@@ -8,4 +8,4 @@ The decomposition of the list of functions is presented in the mind map: Mind Ma
 ### Authorization
 Payments
 Feedback
-Language change ###
+Language change> 
