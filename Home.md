@@ -1,2 +1,1 @@
-# Пример финального проекта QA
-Welcome to the QAExamples wiki!
+# An example of a final QA project
