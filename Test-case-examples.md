@@ -3,3 +3,6 @@
 
 ## Examples of authorization test case bug
 ![TC Authorization bug](https://user-images.githubusercontent.com/69468898/192274295-8b5319ee-8b48-46ea-9456-698d593831ab.png)
+
+## Feedback field test case examples
+![FeedBack field TestCase](https://user-images.githubusercontent.com/69468898/192274650-711aaab2-0f6c-475b-a66b-a9027d3cef0b.png)
