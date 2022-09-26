@@ -2,7 +2,7 @@
 
 ## Software under test (SUT):
 
-The decomposition of the list of functions is presented in the mind map: Mind Map
+The decomposition of the list of functions is presented in the mind map: [Mind Map](https://github.com/LisaGronskaya/QAExamples/wiki/Mind-Map)
 
 ## The list of priority functions and components that are involved in the work:
 * Authorization
