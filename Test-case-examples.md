@@ -14,4 +14,5 @@
 ![Functional TestCase](https://user-images.githubusercontent.com/69468898/192275343-f8ad3e5c-6504-46fa-a1c7-b9f9f1b72a2c.png)
 
 ## Language change test case examples
-![Uploading LangSwitch TestCase.png…]()
+![LangSwitch TestCase](https://user-images.githubusercontent.com/69468898/192275620-e2af671b-804a-478b-b88f-011f22794bca.png)
+
