@@ -19,7 +19,7 @@ The decomposition of the list of functions is presented in the mind map: [Mind M
 
 ## Check List and Test plans Examples: [Check List and Test plans Examples](https://github.com/LisaGronskaya/QAExamples/wiki/Check-List-and-Test-plans-Examples)
 
-## Test cases for the automation: Test Cases for automation [fff](https://github.com/LisaGronskaya/QAExamples/wiki/Test-Cases-for-automation)
+## Test cases for the automation: [Test Cases for automation](https://github.com/LisaGronskaya/QAExamples/wiki/Test-Cases-for-automation)
 
 ## Defects Examples: Bugs in Jira
 
