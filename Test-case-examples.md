@@ -6,3 +6,6 @@
 
 ## Feedback field test case examples
 ![FeedBack field TestCase](https://user-images.githubusercontent.com/69468898/192274650-711aaab2-0f6c-475b-a66b-a9027d3cef0b.png)
+
+## Payment test case examples
+![Payments TestCase](https://user-images.githubusercontent.com/69468898/192274928-4f2e13cf-d420-48c2-8cbf-599e79bf05f1.png)
