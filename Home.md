@@ -17,7 +17,7 @@ The decomposition of the list of functions is presented in the mind map: [Mind M
 
 ## Test Case Examples: [Test Case Examples](https://github.com/LisaGronskaya/QAExamples/wiki/Test-case-examples)
 
-## Check List and Test plans Examples Check List Examples
+## Check List and Test plans Examples [Check List and Test plans Examples](https://github.com/LisaGronskaya/QAExamples/wiki/Check-List-and-Test-plans-Examples)
 
 ## Test cases for the automation: Test Cases for automation
 
