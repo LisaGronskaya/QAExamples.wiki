@@ -10,4 +10,9 @@ The decomposition of the list of functions is presented in the mind map: Mind Ma
 * Feedback
 * Language change
 
+## Determining the required types of testing:
+* Functional testing
+* Security
+* Integration
+
 
