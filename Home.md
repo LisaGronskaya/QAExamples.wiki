@@ -6,7 +6,9 @@ The decomposition of the list of functions is presented in the mind map: Mind Ma
 
 ## The list of priority functions and components that are involved in the work:
 
-> Authorization
+
+***
+Authorization
 Payments
 Feedback
 Language change
