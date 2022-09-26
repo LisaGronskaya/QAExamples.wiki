@@ -9,3 +9,7 @@
 
 ## Payment test case examples
 ![Payments TestCase](https://user-images.githubusercontent.com/69468898/192274928-4f2e13cf-d420-48c2-8cbf-599e79bf05f1.png)
+
+## Functional test case
+![Functional TestCase](https://user-images.githubusercontent.com/69468898/192275343-f8ad3e5c-6504-46fa-a1c7-b9f9f1b72a2c.png)
+
