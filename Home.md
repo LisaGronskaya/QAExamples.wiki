@@ -15,4 +15,12 @@ The decomposition of the list of functions is presented in the mind map: Mind Ma
 * Security
 * Integration
 
+## Test Case Examples: Test Case Examples
+
+## Test Checklist Examples: Check List Examples
+
+## Test cases for the automation: Test Cases for automation
+
+## Defects Examples: Bugs in Jira
+
 
